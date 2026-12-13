@@ -1,0 +1,7 @@
+.venv/
+.vscode/
+__pycache__/
+.pytest_cache/
+.pytest_tmp/
+*.db-shm
+*.db-wal
