@@ -1,0 +1,18 @@
+{
+  "winning_model": "HistGradientBoostingClassifier",
+  "best_params": {
+    "clf": "HistGradientBoostingClassifier(random_state=42)",
+    "clf__learning_rate": 0.05,
+    "clf__max_depth": 4,
+    "clf__max_iter": 100,
+    "preprocessor__num__scaler": "passthrough"
+  },
+  "best_cv_roc_auc": 0.9804068342172494,
+  "best_cv_f1": 0.9316339208792679,
+  "best_cv_accuracy": 0.9313466883379856,
+  "best_train_roc_auc": 0.9877559759580337,
+  "dummy_baseline_roc_auc": 0.5,
+  "dummy_baseline_accuracy": 0.49898926278788275,
+  "cv_folds": 5,
+  "candidates_evaluated": 26
+}

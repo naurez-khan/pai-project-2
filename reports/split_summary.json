@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "total_problems": 500,
+  "train_problems": 400,
+  "test_problems": 100,
+  "problem_overlap": 0,
+  "train_pairs": 6922,
+  "train_positive_pairs": 3461,
+  "train_negative_pairs": 3461,
+  "test_pairs": 1800,
+  "test_positive_pairs": 900,
+  "test_negative_pairs": 900
+}
